@@ -43,7 +43,7 @@
 	<PackageReference Include="nucs.JsonSettings" Version="2.0.0-alpha7" />
 	<PackageReference Include="nucs.JsonSettings.Autosave" Version="2.0.0-alpha7" />
 	<PackageReference Include="Prism.DryIoc" Version="8.1.97" />
-	<PackageReference Include="YamlDotNet" Version="11.2.0" />
+	<PackageReference Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
   <ItemGroup>
     <Resource Include="Resources\Error.png" />
